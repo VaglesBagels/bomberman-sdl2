@@ -1,0 +1,116 @@
+[
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\main.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\main.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\main.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Game.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Game.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Game.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Game.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Core\\Animation.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Core\\Animation.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Core\\Animation.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Core\\Animation.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Scenes\\Scene.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\Scene.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\Scene.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Scenes\\Scene.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Scenes\\MenuScene.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\MenuScene.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\MenuScene.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Scenes\\MenuScene.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Scenes\\LevelScene.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\LevelScene.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\LevelScene.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Scenes\\LevelScene.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Scenes\\GameOverScene.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\GameOverScene.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\GameOverScene.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Scenes\\GameOverScene.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Scenes\\StageScene.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\StageScene.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Scenes\\StageScene.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Scenes\\StageScene.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Managers\\SceneManager.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Managers\\SceneManager.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Managers\\SceneManager.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Managers\\SceneManager.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Managers\\AssetManager.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Managers\\AssetManager.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Managers\\AssetManager.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Managers\\AssetManager.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Object.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Object.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Object.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Object.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Text.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Text.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Text.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Text.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Sprite.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Sprite.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Sprite.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Sprite.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Creature.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Creature.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Creature.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Creature.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Enemy.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Enemy.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Enemy.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Enemy.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Player.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Player.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Player.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Player.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Music.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Music.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Music.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Music.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Entities\\Sound.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Sound.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Entities\\Sound.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Entities\\Sound.cpp.obj"
+},
+{
+  "directory": "C:/Phoenix/CG Spectrum/WillMasek/Bomberman/bomberman-sdl2/out/build/x64-Debug",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\emela\\vcpkg\\installed\\x64-windows\\include\\SDL2 -I\"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\" /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /std:c++17 /W4 /MT /Fosrc\\CMakeFiles\\bomberman.dir\\Util\\Pathfinding.cpp.obj /Fdsrc\\CMakeFiles\\bomberman.dir\\ /FS -c \"C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Util\\Pathfinding.cpp\"",
+  "file": "C:\\Phoenix\\CG Spectrum\\WillMasek\\Bomberman\\bomberman-sdl2\\src\\Util\\Pathfinding.cpp",
+  "output": "src\\CMakeFiles\\bomberman.dir\\Util\\Pathfinding.cpp.obj"
+}
+]
